@@ -13,9 +13,6 @@
 ### 🚀 Latest Projects
 
 <!-- START_SECTION:latest_projects -->
-- [**SobiRun**](https://github.com/Anasfaiq/SobiRun) - Endless runner game
-- [**mini-url-shortener**](https://github.com/Anasfaiq/mini-url-shortener) - Simple url shortener
-- [**Anasfaiq**](https://github.com/Anasfaiq/Anasfaiq) - No description yet
 
 <!-- END_SECTION:latest_projects -->
 
